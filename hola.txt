@@ -3,3 +3,4 @@ este es el texto nuevo
 Estoy practicando para mi examen
 estew cambio sdolo eesta en la rama prueba
 Simulacro general de Git 1ºDAM
+Estoy trabajando en una rama independiente
